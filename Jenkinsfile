@@ -3,7 +3,7 @@ pipeline {
 
     environment {
 
-        KUBECONFIG = "/Users/sailokesh/.kube/config"
+        KUBECONFIG = "/Users/vivek/.kube/config"
         // Docker image name
         DOCKER_IMAGE = "employeeprofilemanagement_image"
 
@@ -23,7 +23,7 @@ pipeline {
         ----------------------------------------- */
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/SaiLokesh789/employeeprofilemanagement'
+                git branch: 'main', url: 'https://github.com/Vivek-645/employeeprofilemanagement.git'
             }
         }
 
